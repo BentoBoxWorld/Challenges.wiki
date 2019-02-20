@@ -1,4 +1,5 @@
 <h2><b>Challenges</b> (addon.yml)</h2>
+The Challenges are part of each Addon's core features. Commands are executed by referencing the Addon or Addon Alias names.  For example, in the BSkyBlock Addon, you would use /bskyblock challenges as the command and that interacts with only on the BSkyBlock worlds.  Similarly, using /acidisland challenges is specific to the AcidIsland worlds.  See Commands for more details.
 <table align='center'>
 <tr>
 <td align='left'><b>Permission</b></td>
