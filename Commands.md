@@ -14,16 +14,34 @@ Commands for Challenges are formatted by the command being the Addon or the Addo
 <td align='left' nowrap=nowrap>bskyblock.admin.challenges</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap><b>/cave challenges</b></td>
+<td align='left' nowrap=nowrap><b>/acid challenges</b></td>
+<td align='left' nowrap=nowrap>op</td>
+<td align='left' nowrap=nowrap>Access AcidIsland Admin Challenges GUI</td>
+<td align='left' nowrap=nowrap>acidisland.admin.challenges</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap><b>/cbadmin challenges</b></td>
 <td align='left' nowrap=nowrap>op</td>
 <td align='left' nowrap=nowrap>Access CaveBlock Admin Challenges GUI</td>
 <td align='left' nowrap=nowrap>caveblock.admin.challenges</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap><b>/skygrid challenges</b></td>
+<td align='left' nowrap=nowrap><b>/sgadmin challenges</b></td>
 <td align='left' nowrap=nowrap>op</td>
 <td align='left' nowrap=nowrap>Access SkyGrid Admin Challenges GUI</td>
 <td align='left' nowrap=nowrap>skygrid.admin.challenges</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap><b>/cave challenges</b></td>
+<td align='left' nowrap=nowrap>true</td>
+<td align='left' nowrap=nowrap>Access CaveBlockPlayer Challenges GUI</td>
+<td align='left' nowrap=nowrap>caveblock.challenges</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap><b>/skygrid challenges</b></td>
+<td align='left' nowrap=nowrap>true</td>
+<td align='left' nowrap=nowrap>Access SkyGrid Player Challenges GUI</td>
+<td align='left' nowrap=nowrap>skygrid.challenges</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/ai challenges</b></td>
