@@ -1,0 +1,39 @@
+<h2><b>Challenges Commands</b></h2>
+<table align='center'>
+<tr>
+<td align='left'><b>Command</b></td>
+<td align='left'><b>Enable For</b></td>
+<td align='left'><b>Description</b></td>
+<td align='left'><b>Permission</b></td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap><b>/bsbadmin challenges</b></td>
+<td align='left' nowrap=nowrap>op</td>
+<td align='left' nowrap=nowrap>Access BSkyBlock Admin Challenges GUI</td>
+<td align='left' nowrap=nowrap>bskyblock.admin.challenges</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap><b>/cave challenges</b></td>
+<td align='left' nowrap=nowrap>op</td>
+<td align='left' nowrap=nowrap>Access CaveBlock Admin Challenges GUI</td>
+<td align='left' nowrap=nowrap>caveblock.admin.challenges</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap><b>/skygrid challenges</b></td>
+<td align='left' nowrap=nowrap>op</td>
+<td align='left' nowrap=nowrap>Access SkyGrid Admin Challenges GUI</td>
+<td align='left' nowrap=nowrap>skygrid.admin.challenges</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap><b>/ai challenges</b></td>
+<td align='left' nowrap=nowrap>true</td>
+<td align='left' nowrap=nowrap>Access AcidIsland Player Challenges GUI</td>
+<td align='left' nowrap=nowrap>acidisland.challenges</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap><b>/island challenges</b></td>
+<td align='left' nowrap=nowrap>true</td>
+<td align='left' nowrap=nowrap>Access BSkyBlock Player Challenges GUI</td>
+<td align='left' nowrap=nowrap>bskyblock.challenges</td>
+</tr>
+</table>
