@@ -1,4 +1,5 @@
 <h2><b>Challenges Commands</b></h2>
+Commands for Challenges are formatted by the command being the Addon or the Addon Alias as the command followed by the "challenges" mode to use.
 <table align='center'>
 <tr>
 <td align='left'><b>Command</b></td>
