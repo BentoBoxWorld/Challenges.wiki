@@ -41,9 +41,4 @@ The Challenges are part of each Addon's core features. Commands are executed by 
 <td align='left' nowrap=nowrap>true</td>
 <td align='left' nowrap=nowrap>Let the player use the <b>/cave challenges</b> command</td>
 </tr>
-<tr>
-<td align='left' nowrap=nowrap>skygrid.challenges</td>
-<td align='left' nowrap=nowrap>true</td>
-<td align='left' nowrap=nowrap>Let the player use the <b>/skygrid challenges</b> command</td>
-</tr>
 </table>
