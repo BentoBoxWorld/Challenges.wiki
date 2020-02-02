@@ -26,4 +26,4 @@
 All guidelines are described in [BentoBox Wiki](https://github.com/BentoBoxWorld/BentoBox/wiki/Translate-BentoBox-and-addons#guidelines).
 
 ## Challenges and Levels Descriptions
-Currently, there is no option to translate challenges and levels via the Challenges addon repository. However, BentoBox provides [Web Library] (https://github.com/BentoBoxWorld/weblink/tree/master/challenges/library) were translated packages can be uploaded.
+Currently, there is no option to translate challenges and levels via the Challenges addon repository. However, BentoBox provides [Web Library](https://github.com/BentoBoxWorld/weblink/tree/master/challenges/library) were translated packages can be uploaded.
