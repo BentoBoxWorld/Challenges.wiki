@@ -17,10 +17,10 @@
 | :x: | [Vietnamese](https://gitlocalize.com/repo/2896/vi/src/main/resources/locales) | `vi` | ![gitlocalized](https://gitlocalize.com/repo/2896/vi/badge.svg) |
 | :x: | [Indonesian](https://gitlocalize.com/repo/2896/id/src/main/resources/locales) | `id` | ![gitlocalized](https://gitlocalize.com/repo/2896/id/badge.svg) |
 | :heavy_check_mark: | [Japanese](https://gitlocalize.com/repo/2896/jp/src/main/resources/locales) | `jp` | ![gitlocalized](https://gitlocalize.com/repo/2896/jp/badge.svg) |
-| :heavy_check_mark: | [Turkish](https://gitlocalize.com/repo/2896/tr/src/main/resources/locales) | `jp` | ![gitlocalized](https://gitlocalize.com/repo/2896/tr/badge.svg) |
-| :x: | [Romanian](https://gitlocalize.com/repo/2896/ro/src/main/resources/locales) | `jp` | ![gitlocalized](https://gitlocalize.com/repo/2896/ro/badge.svg) |
-| :x: | [Portuguese](https://gitlocalize.com/repo/2896/pt/src/main/resources/locales) | `jp` | ![gitlocalized](https://gitlocalize.com/repo/2896/pt/badge.svg) |
-| :x: | [Korean](https://gitlocalize.com/repo/2896/ko/src/main/resources/locales) | `jp` | ![gitlocalized](https://gitlocalize.com/repo/2896/ko/badge.svg) |
+| :heavy_check_mark: | [Turkish](https://gitlocalize.com/repo/2896/tr/src/main/resources/locales) | `tr` | ![gitlocalized](https://gitlocalize.com/repo/2896/tr/badge.svg) |
+| :x: | [Romanian](https://gitlocalize.com/repo/2896/ro/src/main/resources/locales) | `ro` | ![gitlocalized](https://gitlocalize.com/repo/2896/ro/badge.svg) |
+| :x: | [Portuguese](https://gitlocalize.com/repo/2896/pt/src/main/resources/locales) | `pt` | ![gitlocalized](https://gitlocalize.com/repo/2896/pt/badge.svg) |
+| :x: | [Korean](https://gitlocalize.com/repo/2896/ko/src/main/resources/locales) | `ko` | ![gitlocalized](https://gitlocalize.com/repo/2896/ko/badge.svg) |
 
 ## Guidelines
 All guidelines are described in [BentoBox Wiki](https://github.com/BentoBoxWorld/BentoBox/wiki/Translate-BentoBox-and-addons#guidelines).
